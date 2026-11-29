@@ -86,21 +86,24 @@ Full Stack Developer with hands-on experience in building scalable, secure, and 
 
 ## 📊 GitHub Analytics
 
+
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Aryan3315&show_icons=true&theme=tokyonight" width="48%" />
-</p>
-<p align="center>
-  <img src="https://streak-stats.demolab.com?user=Aryan3315&theme=tokyonight" width="48%" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Aryan3315&layout=compact&theme=tokyonight" width="50%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Aryan3315&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan3315&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 ## 📈 Contribution Graph
 
-[![Aryan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Aryan3315&theme=tokyo-night)](https://github.com/Aryan3315)
 
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aryan3315&theme=tokyo-night&hide_border=true" width="100%"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aryan3315&theme=tokyonight&hide_border=true"/>
+</p>
 
 ## 🐍 Contribution Snake
 
